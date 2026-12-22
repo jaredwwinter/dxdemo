@@ -1,0 +1,14 @@
+Create a Ruby or Python Script
+Write a script that fetches merged pull request data from the GitHub API.
+Output the results to a CSV file.
+ 
+CSV Output Requirements:
+- Author information (GitHub user details)
+- Merger information (same as author for this exercise)
+- Pull request details:       
+- Number of additions
+- Number of deletions
+- PR creation timestamp
+- PR merge timestamp
+- Time difference between creation and merge
+
